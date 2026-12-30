@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kasfayail, data analyst portfolio</title>
+<meta name="description" content="Four business questions answered with Excel, SQL, Python and dashboards. Looking for a data analyst internship.">
+<link rel="canonical" href="https://kasfayail14.github.io/en.html">
+<link rel="alternate" hreflang="id" href="https://kasfayail14.github.io/">
+<link rel="alternate" hreflang="en" href="https://kasfayail14.github.io/en.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kasfayail, data analyst portfolio">
+<meta property="og:description" content="Four business questions answered with Excel, SQL, Python and dashboards. Looking for a data analyst internship.">
+<meta property="og:url" content="https://kasfayail14.github.io/en.html">
+<meta property="og:image" content="https://kasfayail14.github.io/images/excel-1.png">
+<link rel="icon" href="images/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="lompat" href="#proyek">Skip to projects</a>
+<nav class="nav"><a class="nama" href="#atas"><img src="images/favicon.png" alt=""><span>Kasfayail</span></a><a href="#proyek">Projects</a><a href="#tentang">About</a><a href="#kontak">Contact</a><a class="bahasa" href="index.html" lang="id" hreflang="id">Indonesia</a></nav>
+
+<header class="band hero" id="atas"><div><div>
+<h1>Data Analyst <b>Portfolio</b></h1>
+<p class="siapa">I’m Kasfayail, an Economics Education student at Universitas Negeri Jakarta. I’m looking for a data analyst internship.</p>
+<p class="tanya">Four business questions, answered with Excel, SQL, Python and dashboards.</p>
+<div class="tombol"><a class="btn isi" href="#proyek">See my projects</a><a class="btn" href="mailto:kasfayail14@gmail.com">Email me</a></div>
+</div><div class="bingkai"><i></i><i></i><i></i><i></i><img src="images/foto.webp" width="659" height="820" alt="Portrait of Kasfayail"></div></div></header>
+
+<section class="band" id="proyek"><h2>Four projects, four answers</h2>
+<ul class="daftar"><li><a href="#excel"><img src="images/ikon-excel.png" alt=""><small>Project 1: Excel</small><q>Sales are growing, so where is the profit going?</q><span>Sales discounted above 20% lost $135.4K.</span></a></li><li><a href="#sql"><img src="images/ikon-supabase.png" alt=""><small>Project 2: SQL</small><q>Is the 2024 growth real, or just a few big orders?</q><span>Growth is 11.7% without bulk orders, not 23.4%.</span></a></li><li><a href="#python"><img src="images/ikon-colab.png" alt=""><small>Project 3: Python</small><q>What should we restock, and who needs a payment reminder?</q><span>82 of 820 customers owe 63% of the unpaid value.</span></a></li><li><a href="#dataviz"><img src="images/ikon-datastudio.png" alt=""><small>Project 4: Data visualization</small><q>Was the June 2022 sales jump real?</q><span>Two orders made up 68% of June sales.</span></a></li></ul>
+<p class="ket" style="margin-top:20px">These are case studies from a data analysis bootcamp, not work for a client.</p></section>
+
+<!-- ===== PROJECT 1: Excel ===== -->
+<section class="band alt" id="excel">
+<div class="kepala"><img src="images/ikon-excel.png" alt="" width="64" height="64"><div><small>Project 1: Excel</small><h2>Sales are growing, so where is the profit going?</h2><p class="jawab">Discounts above 20% lost $135.4K in four years. That is about a third of the profit made on all other sales.</p></div></div>
+<div class="dua"><div class="kartu"><h3>Every discount band above 20% loses money</h3><p class="sub">Profit by discount band, 2014–2017, thousand USD</p><div class="batang" style="--nol:19.27%"><div><span>No discount</span><div class="trek"><i style="left:19.27%;width:80.73%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">321.0</span></div><div><span>1–10%</span><div class="trek"><i style="left:19.27%;width:2.26%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">9.0</span></div><div><span>11–20%</span><div class="trek"><i style="left:19.27%;width:23.09%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">91.8</span></div><div><span>21–30%</span><div class="trek"><i style="left:16.65%;width:2.62%;border-radius:4px 0 0 4px;--c:var(--yellow)"></i></div><span class="n">−10.4</span></div><div><span>31–50%</span><div class="trek"><i style="left:7.09%;width:12.17%;border-radius:4px 0 0 4px;--c:var(--yellow)"></i></div><span class="n">−48.4</span></div><div><span>51–80%</span><div class="trek"><i style="left:0.00%;width:19.27%;border-radius:4px 0 0 4px;--c:var(--yellow)"></i></div><span class="n">−76.6</span></div></div><div class="total"><p style="--c:var(--green)"><b>+$421.8K</b>profit at 20% or less</p><p style="--c:var(--yellow)"><b>−$135.4K</b>loss above 20%</p></div></div>
+<ul class="temuan"><li><h4>14% of order lines wiped out a third of other profit</h4><dl><dt>Do</dt><dd>Cap discounts at 20%. Anything higher needs a manager’s approval.</dd><dt class="u">Measure</dt><dd>Share of sales discounted above 20%, now 16%</dd></dl></li><li><h4>Four states made 66% of these losses</h4><dl><dt>Do</dt><dd>Start the cap in Texas, Ohio, Pennsylvania and Illinois. All four make money at 20% or less.</dd><dt class="u">Measure</dt><dd>Monthly profit in these four states</dd></dl></li><li><h4>Three product groups can’t afford a 20% discount</h4><dl><dt>Do</dt><dd>Give no discount on Supplies. Keep Storage and Tables at 10% or less.</dd><dt class="u">Measure</dt><dd>Profit margin on Tables, now −8.6%</dd></dl></li></ul></div>
+<div class="dua"><div class="kartu"><h3>The problem</h3><p>In 2017 sales grew 20%, but profit grew only 14%. Management needed to know what was eating into the margin.</p><p class="ket" style="margin-top:20px">US retail sales case study, 2014 to 2017</p><div class="angka"><p><b>9,993</b><span>order lines</span></p><p><b>$2.30M</b><span>sales</span></p><p><b>$286K</b><span>profit</span></p></div></div>
+<div class="kartu"><h3>How I worked</h3><ol class="langkah"><li><span>Remove 1 duplicate row and fix 449 postal codes.</span></li><li><span>Add discount band, normal price and cost columns.</span></li><li><span>Compare profit by year, discount, state and product.</span></li><li><span>Build a dashboard with charts and slicers.</span></li></ol></div></div>
+<div class="galeri"><h3>Dashboard</h3><div class="baris" style="--k:2">
+<figure class=besar><a class="g" href="images/excel-1.png"><img src="images/excel-1.png" alt="Sales dashboard" loading="lazy"></a><figcaption><b>Sales dashboard</b><span>Filters by year, region, segment, month and day. The dashboard is in Indonesian (diskon = discount, rugi = loss).</span></figcaption></figure>
+<figure><a class="g" href="images/excel-2.png"><img src="images/excel-2.png" alt="Discount charts up close" loading="lazy"></a><figcaption><b>Discount charts up close</b><span>Ten states lose money. Texas lost $25.7K and Ohio $17.0K.</span></figcaption></figure>
+<figure><a class="g" href="images/excel-3.png"><img src="images/excel-3.png" alt="Clean data" loading="lazy"></a><figcaption><b>Clean data</b><span>Customer names and IDs are covered for privacy.</span></figcaption></figure>
+</div></div>
+<div class="galeri"><h3>Behind the numbers</h3><pre class="kode">Normal price  =Q2/(1-S2)
+Above 20%     =IF(S2&gt;0.2,1,0)
+2017 profit   =SUMIFS(Profit,Year,2017)
+Margin        =D11/C11</pre><p class="ket" style="margin-top:8px">Formulas from the workbook, shortened.</p></div>
+<div class="akhir"><p>This shows a link, not proof of cause. Test the cap in a few states before applying it everywhere.</p><div class="tombol"><a class="btn isi" href="https://github.com/kasfayail14/data-analyst-portfolio/raw/main/1-excel-sales-profit/sales_profit_dashboard.xlsx">Download Excel</a><a class="btn" href="https://github.com/kasfayail14/data-analyst-portfolio/tree/main/1-excel-sales-profit">View on GitHub</a></div></div>
+</section>
+<!-- ===== PROJECT 2: SQL ===== -->
+<section class="band" id="sql">
+<div class="kepala"><img src="images/ikon-supabase.png" alt="" width="64" height="64"><div><small>Project 2: SQL</small><h2>Is the 2024 growth real, or just a few big orders?</h2><p class="jawab">It is real, but half as big as it looks: 11.7% without bulk orders, not 23.4%.</p></div></div>
+<div class="dua"><div class="kartu"><h3>Growth halves without bulk orders</h3><p class="sub">Revenue growth 2024 vs 2023, paid orders, %</p><div class="leg"><span style="--c:var(--grey)">All orders</span><span style="--c:var(--green)">Without bulk orders</span></div><div class="batang pasang" style="--lbl:4em;gap:20px"><div><span class="lab">Total</span><div class="trek"><i style="left:0;width:30.39%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">23.4</span><div class="trek"><i style="left:0;width:15.19%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">11.7</span></div><div><span class="lab">Offline</span><div class="trek"><i style="left:0;width:100.00%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">77.0</span><div class="trek"><i style="left:0;width:51.69%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">39.8</span></div><div><span class="lab">Web</span><div class="trek"><i style="left:0;width:39.09%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">30.1</span><div class="trek"><i style="left:0;width:18.31%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">14.1</span></div><div><span class="lab">App</span><div class="trek"><i style="left:0;width:1.17%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">0.9</span><div class="trek"><i style="left:0;width:0.52%;border-radius:0 4px 4px 0;--c:var(--green)"></i></div><span class="n">0.4</span></div></div></div>
+<ul class="temuan"><li><h4>61 bulk orders made up 41% of 2024 revenue</h4><dl><dt>Do</dt><dd>Set separate targets and reports for bulk and regular orders.</dd><dt class="u">Measure</dt><dd>Growth in regular orders, now 11.7%</dd></dl></li><li><h4>Food &amp; Beverage leads regular demand, with 1,130 units</h4><dl><dt>Do</dt><dd>Plan routine stock from regular orders. Handle bulk orders as pre-orders.</dd><dt class="u">Measure</dt><dd>Stock-outs and leftover stock by category</dd></dl></li><li><h4>The app is the largest channel but grew only 0.9%</h4><dl><dt>Do</dt><dd>Test an app promo with a small group of customers first.</dd><dt class="u">Measure</dt><dd>Orders against customers without the promo</dd></dl></li></ul></div>
+<div class="dua"><div class="kartu"><h3>The problem</h3><p>Revenue rose 23% in 2024. Before planning around it, the board needed to know how much came from regular orders.</p><p class="ket" style="margin-top:20px">Tokopaedi, simulated online store data, 2020 to 2024</p><div class="angka"><p><b>22,812</b><span>order lines</span></p><p><b>4,657</b><span>customers</span></p><p><b>6</b><span>linked tables</span></p></div></div>
+<div class="kartu"><h3>How I worked</h3><ol class="langkah"><li><span>Import six tables into Supabase and check the row counts.</span></li><li><span>Check keys, duplicates and paid orders.</span></li><li><span>Label orders of 200 units or more as bulk instead of deleting them.</span></li><li><span>Compare growth with and without bulk orders.</span></li></ol></div></div>
+<div class="galeri"><h3>Dashboard</h3>
+<!-- PRATINJAU: hapus baris di bawah ini setelah gambar diganti screenshot Excel asli -->
+<p class="ket" style="margin-top:14px">These images are previews rendered from my Excel workbook.</p>
+<div class="baris" style="--k:3">
+<figure><a class="g" href="images/sql-1-en.png"><img src="images/sql-1-en.png" alt="Overview" loading="lazy"></a><figcaption><b>Overview</b><span>Revenue by month, with and without bulk orders.</span></figcaption></figure>
+<figure><a class="g" href="images/sql-2-en.png"><img src="images/sql-2-en.png" alt="Products and channels" loading="lazy"></a><figcaption><b>Products and channels</b><span>Offline grew 77%, or 39.8% without bulk orders.</span></figcaption></figure>
+<figure><a class="g" href="images/sql-3-en.png"><img src="images/sql-3-en.png" alt="Customers and funnel" loading="lazy"></a><figcaption><b>Customers and funnel</b><span>34 of 181 new customers bought within 30 days.</span></figcaption></figure>
+</div></div>
+<div class="galeri"><h3>Behind the numbers</h3><figure style="margin-top:18px;max-width:900px"><a class="g" href="images/query-supabase.png"><img src="images/query-supabase.png" alt="Growth query and its result in Supabase" loading="lazy"></a><figcaption><span>Growth query and its result in Supabase</span></figcaption></figure></div>
+<div class="akhir"><p>The event log only covers visits that ended in a purchase, so it can’t show where other visitors dropped out.</p><div class="tombol"><a class="btn isi" href="https://github.com/kasfayail14/data-analyst-portfolio/raw/main/2-sql-revenue-growth/revenue_growth_dashboard.xlsx">Download Excel</a><a class="btn" href="https://github.com/kasfayail14/data-analyst-portfolio/tree/main/2-sql-revenue-growth">View on GitHub</a></div></div>
+</section>
+<!-- ===== PROJECT 3: Python ===== -->
+<section class="band alt" id="python">
+<div class="kepala"><img src="images/ikon-colab.png" alt="" width="64" height="64"><div><small>Project 3: Python</small><h2>What should we restock, and who needs a payment reminder?</h2><p class="jawab">Contact 82 customers first, because they owe 63% of the unpaid value. Restock less of Beauty and Men Fashion.</p></div></div>
+<div class="dua"><div class="kartu"><h3>Two categories are clearly slowing down</h3><p class="sub">Change in units sold per day, 2022 vs 2021, without bulk orders, %</p><div class="batang"><div><span>Beauty &amp; Grooming</span><div class="trek"><i style="left:0;width:100.00%;border-radius:0 4px 4px 0;--c:var(--yellow)"></i></div><span class="n">−25.5</span></div><div><span>Men Fashion</span><div class="trek"><i style="left:0;width:92.16%;border-radius:0 4px 4px 0;--c:var(--yellow)"></i></div><span class="n">−23.5</span></div><div><span>Books</span><div class="trek"><i style="left:0;width:26.27%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">−6.7</span></div><div><span>Health &amp; Sports</span><div class="trek"><i style="left:0;width:21.57%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">−5.5</span></div><div><span>Others</span><div class="trek"><i style="left:0;width:18.82%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">−4.8</span></div><div><span>Appliances</span><div class="trek"><i style="left:0;width:9.41%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">−2.4</span></div><div><span>Soghaat</span><div class="trek"><i style="left:0;width:6.67%;border-radius:0 4px 4px 0;--c:var(--grey)"></i></div><span class="n">−1.7</span></div></div><p class="ket" style="margin-top:18px">The other 8 categories grew.</p></div>
+<ul class="temuan"><li><h4>820 customers left Rp2.78B unpaid in 2022</h4><dl><dt>Do</dt><dd>Contact the 82 largest one by one. Send the rest an automatic reminder.</dd><dt class="u">Measure</dt><dd>Share of the unpaid value that gets paid</dd></dl></li><li><h4>Daily units fell 25.5% in Beauty, 23.5% in Men Fashion</h4><dl><dt>Do</dt><dd>Cut restocking for these two first. “Others” fell only 4.8%.</dd><dt class="u">Measure</dt><dd>Units sold per day and stock left</dd></dl></li><li><h4>Only 31% of Payaxis and 21% of Easypay order lines were paid</h4><dl><dt>Do</dt><dd>Check the failed payments and offer another method right away.</dd><dt class="u">Measure</dt><dd>Paid share by payment method, each month</dd></dl></li></ul></div>
+<div class="dua"><div class="kartu"><h3>The problem</h3><p>The warehouse wanted to know which categories were slowing down. Marketing wanted to know which unpaid customers to contact first.</p><p class="ket" style="margin-top:20px">Simulated online store data, July 2021 to August 2022</p><div class="angka"><p><b>5,884</b><span>order lines</span></p><p><b>3,998</b><span>customers</span></p><p><b>15</b><span>categories</span></p></div></div>
+<div class="kartu"><h3>How I worked</h3><ol class="langkah"><li><span>Join four tables with pandas.</span></li><li><span>Fix 2,200 dates with day and month swapped.</span></li><li><span>Compare units per day, because 2021 has fewer days of data.</span></li><li><span>Rank unpaid customers by the value they owe.</span></li></ol></div></div>
+<div class="galeri"><h3>Dashboard</h3>
+<!-- PRATINJAU: hapus baris di bawah ini setelah gambar diganti screenshot Excel asli -->
+<p class="ket" style="margin-top:14px">These images are previews rendered from my Excel workbook.</p>
+<div class="baris" style="--k:3">
+<figure><a class="g" href="images/python-1-en.png"><img src="images/python-1-en.png" alt="Products and stock" loading="lazy"></a><figcaption><b>Products and stock</b><span>Units by category, 2021 and 2022.</span></figcaption></figure>
+<figure><a class="g" href="images/python-2-en.png"><img src="images/python-2-en.png" alt="Unpaid orders" loading="lazy"></a><figcaption><b>Unpaid orders</b><span>Customer names and real IDs are not shown.</span></figcaption></figure>
+<figure><a class="g" href="images/python-3-en.png"><img src="images/python-3-en.png" alt="Campaign" loading="lazy"></a><figcaption><b>Campaign</b><span>Why the weekend campaign can’t be judged yet.</span></figcaption></figure>
+</div></div>
+<div class="galeri"><h3>Behind the numbers</h3><figure style="margin-top:18px;max-width:900px"><a class="g" href="images/kode-colab.png"><img src="images/kode-colab.png" alt="Date check in Google Colab, before (asli) and after (koreksi) the fix" loading="lazy"></a><figcaption><span>Date check in Google Colab, before (asli) and after (koreksi) the fix</span></figcaption></figure></div>
+<div class="akhir"><p>The weekend campaign can’t be judged yet. Once the dates are fixed, there are no orders in October to December 2022.</p><div class="tombol"><a class="btn isi" href="https://github.com/kasfayail14/data-analyst-portfolio/raw/main/3-python-stock-payments/stock_payments_dashboard.xlsx">Download Excel</a><a class="btn" href="https://github.com/kasfayail14/data-analyst-portfolio/tree/main/3-python-stock-payments">View on GitHub</a></div></div>
+</section>
+<!-- ===== PROJECT 4: Data visualization ===== -->
+<section class="band" id="dataviz">
+<div class="kepala"><img src="images/ikon-datastudio.png" alt="" width="64" height="64"><div><small>Project 4: Data visualization</small><h2>Was the June 2022 sales jump real?</h2><p class="jawab">It did not come from more demand. Two orders made up 68% of June sales, and without them April was the best month.</p></div></div>
+<div class="dua"><div class="kartu"><h3>Without two big orders, April was the best month</h3><p class="sub">Sales value by month, 2022, Rp million</p><div class="leg"><span style="--c:var(--green)">Regular orders</span><span style="--c:var(--yellow)">Two 1,000-unit orders</span></div><div class="kolom"><div><b>551</b><div style="flex:0 1 30.4%;display:flex;flex-direction:column"><i style="flex:551"></i></div><span>Jan</span></div><div><b>437</b><div style="flex:0 1 24.1%;display:flex;flex-direction:column"><i style="flex:437"></i></div><span>Feb</span></div><div><b>530</b><div style="flex:0 1 29.2%;display:flex;flex-direction:column"><i style="flex:530"></i></div><span>Mar</span></div><div><b>776</b><div style="flex:0 1 42.8%;display:flex;flex-direction:column"><i style="flex:776"></i></div><span>Apr</span></div><div><b>596</b><div style="flex:0 1 32.9%;display:flex;flex-direction:column"><i style="flex:596"></i></div><span>May</span></div><div><b>1,524</b><div style="flex:0 1 84.0%;display:flex;flex-direction:column"><i class="k" style="flex:1038"></i><i style="flex:486"></i></div><span>Jun</span></div><div><b>476</b><div style="flex:0 1 26.2%;display:flex;flex-direction:column"><i style="flex:476"></i></div><span>Jul</span></div><div><b>251</b><div style="flex:0 1 13.8%;display:flex;flex-direction:column"><i style="flex:251"></i></div><span>Aug*</span></div></div><p class="ket" style="margin-top:12px">* 1 to 13 August. Without those two orders, June is only 486.</p></div>
+<ul class="temuan"><li><h4>Without two orders, June falls from Rp1.52B to Rp486M</h4><dl><dt>Do</dt><dd>Leave orders this large out of campaign results. Confirm both with sales.</dd><dt class="u">Measure</dt><dd>Monthly sales without 1,000-unit orders</dd></dl></li><li><h4>54% of the sales value hasn’t been paid</h4><dl><dt>Do</dt><dd>Send a payment reminder within 24 hours, starting with the largest orders.</dd><dt class="u">Measure</dt><dd>Share of sales value paid each month, now 46%</dd></dl></li><li><h4>No order shows which campaign it came from</h4><dl><dt>Do</dt><dd>Add a campaign code to every order.</dd><dt class="u">Measure</dt><dd>Orders and AOV with and without a code</dd></dl></li></ul></div>
+<div class="dua"><div class="kartu"><h3>The problem</h3><p>June sales were about twice any other month. Before crediting a campaign, marketing needed to see what was behind the jump.</p><p class="ket" style="margin-top:20px">Same data as Project 3, 1 January to 13 August 2022</p><div class="angka"><p><b>3,202</b><span>orders</span></p><p><b>2,359</b><span>customers</span></p><p><b>Rp5.14B</b><span>sales value</span></p></div></div>
+<div class="kartu"><h3>How I worked</h3><ol class="langkah"><li><span>Start from the raw CSV with 5,884 order lines.</span></li><li><span>Fix swapped dates and trim extra spaces from product names in 111 rows.</span></li><li><span>Define sales value, net profit and AOV.</span></li><li><span>Build a two-page Data Studio report with filters.</span></li></ol></div></div>
+<div class="galeri"><h3>Dashboard</h3><div class="baris" style="--k:2">
+<figure><a class="g" href="images/dataviz-1.png"><img src="images/dataviz-1.png" alt="Sales trend" loading="lazy"></a><figcaption><b>Sales trend</b><span>The June jump, split into regular and very large orders. The report is in Indonesian.</span></figcaption></figure>
+<figure><a class="g" href="images/dataviz-2.png"><img src="images/dataviz-2.png" alt="Product detail" loading="lazy"></a><figcaption><b>Product detail</b><span>The top phone sold 2,000 units, but to only 2 customers.</span></figcaption></figure>
+</div></div>
+<div class="galeri"><h3>Behind the numbers</h3><dl class="defin"><dt>Sales value</dt><dd>price before discount × quantity</dd><dt>Net profit</dt><dd>sales value − cost × quantity</dd><dt>AOV</dt><dd>sales value ÷ number of unique orders</dd></dl></div>
+<div class="akhir"><p>The Data Studio report opens without signing in, and its filters work.</p><div class="tombol"><a class="btn isi" href="https://datastudio.google.com/reporting/de52abf1-e628-41ec-b194-80ec4dadb77a">Open live report</a><a class="btn" href="https://github.com/kasfayail14/data-analyst-portfolio/tree/main/4-dataviz-june-sales">View on GitHub</a></div></div>
+</section>
+
+<section class="band alt tentang" id="tentang"><h2>About me</h2>
+<p>I started with costs and prices. For EcoGiftPlant Box, a student business project, I worked out the cost of 110 gift boxes, set the prices, and projected three years of sales, profit and cash flow.</p>
+<p>Now I’m in a data analysis bootcamp. I clean the data, check whether the numbers can be trusted, and suggest what to do next.</p>
+<div class="dua"><div class="kartu"><h3>Education and experience</h3><ul class="riwayat">
+<li>Universitas Negeri Jakarta<span>Bachelor of Economics Education, semester 5, GPA 3.80 / 4.00</span></li>
+<li>Data Analysis Fullstack Intensive Bootcamp, MySkill<span>In progress, November 2026 to January 2027 (expected)</span></li>
+<li>Microsoft Excel certification, MySkill<span>36 courses, September to December 2026</span></li>
+<li>Business &amp; Financial Analyst, EcoGiftPlant Box<span>May to July 2025. Worked out a total cost of Rp3.13M and an estimated break-even on day 84.</span></li>
+<li>Deputy head of media and communication, student executive board<span>Since April 2026. Coordinate 9 staff.</span></li></ul></div>
+<div class="kartu"><h3>Skills</h3><ul class="riwayat">
+<li>Microsoft Excel<span>Pivot Table, Power Pivot, What-If Analysis, dashboard</span></li>
+<li>SQL<span>PostgreSQL on Supabase: joins, CTEs, window functions, views</span></li>
+<li>Python<span>pandas and Matplotlib in Google Colab and VS Code</span></li>
+<li>Data Studio<span>Interactive reports, still learning</span></li>
+<li>Languages<span>Indonesian (native), English (intermediate)</span></li></ul></div></div></section>
+
+<section class="band kontak" id="kontak"><h2>Let’s talk data</h2>
+<p>I’m looking for a data analyst internship, and I’d be happy to walk you through any of these projects.</p>
+<div class="tombol"><a class="btn isi" href="mailto:kasfayail14@gmail.com">kasfayail14@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/kasfayail-649684221">LinkedIn</a><a class="btn" href="https://github.com/kasfayail14/data-analyst-portfolio">GitHub</a></div></section>
+<footer>Kasfayail, 2026</footer>
+
+<dialog id="zoom" aria-label="Enlarged image"><div class="lihat"><div><p></p><button id="ukuran" type="button">Full size</button><button id="tutup" type="button">Close</button></div><section><img alt=""></section></div></dialog>
+<script>
+{
+const d=document.getElementById('zoom'),v=d.firstElementChild,g=d.querySelector('img');
+document.addEventListener('click',ev=>{const a=ev.target.closest('a.g');if(!a||!d.showModal||ev.ctrlKey||ev.metaKey)return;ev.preventDefault();
+const i=a.querySelector('img');g.src=i.src;g.alt=i.alt;d.querySelector('p').textContent=i.alt;v.classList.remove('asli');d.showModal()});
+document.getElementById('ukuran').onclick=()=>v.classList.toggle('asli');
+document.getElementById('tutup').onclick=()=>d.close();
+}
+</script>
+</body>
+</html>
